@@ -1,0 +1,41 @@
+date,state,district,pincode,gender,age_0_5,age_5_17,age_18_greater
+01-01-2026,Maharashtra,Pune,411001,M,150,200,450
+01-01-2026,Maharashtra,Pune,411001,F,140,190,420
+02-01-2026,Maharashtra,Mumbai,400001,M,180,220,500
+02-01-2026,Maharashtra,Mumbai,400001,F,175,210,480
+03-01-2026,Karnataka,Bangalore,560001,M,160,210,480
+03-01-2026,Karnataka,Bangalore,560001,F,155,200,460
+04-01-2026,Delhi,New Delhi,110001,M,130,150,400
+04-01-2026,Delhi,New Delhi,110001,F,125,140,390
+05-01-2026,Tamil Nadu,Chennai,600001,M,145,180,430
+05-01-2026,Tamil Nadu,Chennai,600001,F,140,170,410
+06-01-2026,Uttar Pradesh,Lucknow,226001,M,110,130,350
+06-01-2026,Uttar Pradesh,Lucknow,226001,F,100,120,330
+07-01-2026,West Bengal,Kolkata,700001,M,135,160,410
+07-01-2026,West Bengal,Kolkata,700001,F,130,150,390
+08-01-2026,Gujarat,Ahmedabad,380001,M,120,150,380
+08-01-2026,Gujarat,Ahmedabad,380001,F,115,140,360
+09-01-2026,Rajasthan,Jaipur,302001,M,105,130,340
+09-01-2026,Rajasthan,Jaipur,302001,T,5,2,10
+10-01-2026,Kerala,Thiruvananthapuram,695001,M,90,110,300
+10-01-2026,Kerala,Thiruvananthapuram,695001,F,95,115,310
+11-01-2026,Telangana,Hyderabad,500001,M,140,170,440
+11-01-2026,Telangana,Hyderabad,500001,F,135,160,420
+12-01-2026,Odisha,Bhubaneswar,751001,M,100,120,320
+12-01-2026,Odisha,Bhubaneswar,751001,F,95,115,310
+13-01-2026,Punjab,Chandigarh,160001,M,115,140,370
+13-01-2026,Punjab,Chandigarh,160001,F,110,130,350
+14-01-2026,Assam,Guwahati,781001,M,95,115,310
+14-01-2026,Assam,Guwahati,781001,F,90,110,300
+15-01-2026,Bihar,Patna,800001,M,125,150,390
+15-01-2026,Bihar,Patna,800001,F,120,140,370
+16-01-2026,Madhya Pradesh,Indore,452001,M,110,135,360
+16-01-2026,Madhya Pradesh,Indore,452001,F,105,130,350
+17-01-2026,Maharashtra,Pune,411002,M,130,180,400
+17-01-2026,Maharashtra,Pune,411002,F,125,170,390
+18-01-2026,Karnataka,Bangalore,560002,M,150,200,450
+18-01-2026,Karnataka,Bangalore,560002,F,145,190,440
+19-01-2026,Tamil Nadu,Chennai,600002,M,135,170,420
+19-01-2026,Tamil Nadu,Chennai,600002,F,130,160,400
+20-01-2026,Delhi,New Delhi,110002,M,120,140,380
+20-01-2026,Delhi,New Delhi,110002,F,115,130,370
